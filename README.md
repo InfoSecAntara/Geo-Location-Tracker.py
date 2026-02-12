@@ -129,13 +129,6 @@
 
 ``perl Th3inspector.pl -c example.com``
 
-<hr>
-<h2>BUG ?</h2>
-<ul>
-<li>Submit new issue</li>
-<li>pm me in gmail</li>
-<li>do you want ask about all my tools ? you can add me in <a href="https://fb.me/mohamed.riahi.official.account">https://fb.me/mohamed.riahi.official.account</a></li>
-</ul>
 
 ## Installation [Linux](https://wikipedia.org/wiki/Linux) [![alt tag](http://icons.iconarchive.com/icons/dakirby309/simply-styled/32/OS-Linux-icon.png)](https://fr.wikipedia.org/wiki/Linux)
 
@@ -165,8 +158,4 @@ Open CMD and type the following commands:
 cd Desktop/Th3inspector-master/
 perl Th3inspector.pl
 ```
-<h2>Version</h2>
-<strong>Current version is 1.9</strong>
-<strong>What's New </strong>
-<p>• speed up<p>
-<p>• Bug fixes<p>
+
